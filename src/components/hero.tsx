@@ -19,7 +19,7 @@ export function Hero() {
             卻持續前進的生活方式
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-12 max-w-2xl font-light leading-relaxed">
-            跟我一起精準投入、穩定成長。在嘈雜的時代，為那些容易被忽略、卻很有價值的想法留個位置。
+            跟我一起精準投入、穩定成長。
           </p>
           <div className="flex flex-wrap gap-4">
             <div className="h-px w-24 bg-primary mt-6 hidden md:block" />

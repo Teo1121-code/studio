@@ -21,40 +21,6 @@ const caseData = [
         hint: "newspaper article"
       }
     ]
-  },
-  {
-    id: 2,
-    category: "觀點",
-    description: "關於生活美學與成長策略的個人見解。",
-    items: [
-      {
-        title: "測試一種不內捲的前進方式",
-        image: PlaceHolderImages.find(img => img.id === "viewpoint-1")?.imageUrl,
-        hint: "meditation focus"
-      },
-      {
-        title: "社群媒體的兩面刃：連接與孤立",
-        image: PlaceHolderImages.find(img => img.id === "viewpoint-2")?.imageUrl,
-        hint: "digital connection"
-      }
-    ]
-  },
-  {
-    id: 3,
-    category: "雜記",
-    description: "靈感、科技趨勢與人文碎片隨手筆記。",
-    items: [
-      {
-        title: "AI時代的倫理挑戰與人文關懷",
-        image: PlaceHolderImages.find(img => img.id === "note-1")?.imageUrl,
-        hint: "artificial intelligence"
-      },
-      {
-        title: "如何在資訊爆炸時代保持清醒思考",
-        image: PlaceHolderImages.find(img => img.id === "note-2")?.imageUrl,
-        hint: "brain map"
-      }
-    ]
   }
 ];
 
