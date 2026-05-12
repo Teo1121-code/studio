@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "op-ed-1",
+      "description": "RWNews Column",
+      "imageUrl": "https://picsum.photos/seed/tobias1/800/600",
+      "imageHint": "news analysis"
+    },
+    {
+      "id": "op-ed-2",
+      "description": "Taipei Times Column",
+      "imageUrl": "https://picsum.photos/seed/tobias2/800/600",
+      "imageHint": "newspaper article"
+    },
+    {
+      "id": "viewpoint-1",
+      "description": "Life Philosophy",
+      "imageUrl": "https://picsum.photos/seed/tobias3/800/600",
+      "imageHint": "meditation focus"
+    },
+    {
+      "id": "viewpoint-2",
+      "description": "Social Media Paradox",
+      "imageUrl": "https://picsum.photos/seed/tobias4/800/600",
+      "imageHint": "digital connection"
+    },
+    {
+      "id": "note-1",
+      "description": "AI Ethics",
+      "imageUrl": "https://picsum.photos/seed/tobias5/800/600",
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "note-2",
+      "description": "Clear Thinking",
+      "imageUrl": "https://picsum.photos/seed/tobias6/800/600",
+      "imageHint": "brain map"
+    }
+  ]
 }
