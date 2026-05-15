@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -13,13 +14,13 @@ const caseData = [
       {
         title: "菱傳媒網路民調專欄",
         image: PlaceHolderImages.find(img => img.id === "op-ed-1")?.imageUrl,
-        hint: "news analysis",
+        hint: "news website",
         link: "https://rwnews.tw/article.php?news=12858"
       },
       {
         title: "Taipei Times：Taiwan should learn from Canada 2025",
         image: PlaceHolderImages.find(img => img.id === "op-ed-2")?.imageUrl,
-        hint: "newspaper article",
+        hint: "editorial layout",
         link: "https://www.taipeitimes.com/News/editorials/archives/2025/05/06/2003836383"
       }
     ]
@@ -44,7 +45,7 @@ export function CaseGrid() {
               {section.items.map((item, idx) => (
                 <Card key={idx} className="group border-none shadow-none bg-transparent overflow-hidden">
                   <CardContent className="p-0 space-y-4">
-                    <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-muted border border-border/40">
+                    <div className="relative aspect-[16/10] rounded-2xl overflow-hidden bg-muted border border-border/40 shadow-sm">
                       <Image
                         src={item.image || `https://picsum.photos/seed/${item.title}/800/600`}
                         alt={item.title}
@@ -52,7 +53,7 @@ export function CaseGrid() {
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
                         data-ai-hint={item.hint}
                       />
-                      <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-500" />
+                      <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/5 transition-colors duration-500" />
                     </div>
                     <div className="flex items-end justify-between gap-4">
                       <h3 className="text-xl font-medium leading-snug group-hover:text-primary transition-colors">

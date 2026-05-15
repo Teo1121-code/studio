@@ -2,21 +2,21 @@
   "placeholderImages": [
     {
       "id": "op-ed-1",
-      "description": "RWNews Column",
-      "imageUrl": "https://picsum.photos/seed/tobias1/800/600",
-      "imageHint": "news analysis"
+      "description": "菱傳媒專欄截圖質感",
+      "imageUrl": "https://picsum.photos/seed/tobias-news-1/800/600",
+      "imageHint": "news website"
     },
     {
       "id": "op-ed-2",
-      "description": "Taipei Times Column",
-      "imageUrl": "https://picsum.photos/seed/tobias2/800/600",
-      "imageHint": "newspaper article"
+      "description": "Taipei Times 專欄截圖質感",
+      "imageUrl": "https://picsum.photos/seed/tobias-news-2/800/600",
+      "imageHint": "editorial layout"
     },
     {
       "id": "viewpoint-1",
       "description": "Life Philosophy",
       "imageUrl": "https://picsum.photos/seed/tobias3/800/600",
-      "imageHint": "meditation focus"
+      "imageHint": "minimalist aesthetic"
     },
     {
       "id": "viewpoint-2",
