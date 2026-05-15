@@ -13,12 +13,14 @@ const caseData = [
       {
         title: "菱傳媒網路民調專欄",
         image: PlaceHolderImages.find(img => img.id === "op-ed-1")?.imageUrl,
-        hint: "news analysis"
+        hint: "news analysis",
+        link: "https://rwnews.tw/article.php?news=12858"
       },
       {
         title: "Taipei Times：Taiwan should learn from Canada 2025",
         image: PlaceHolderImages.find(img => img.id === "op-ed-2")?.imageUrl,
-        hint: "newspaper article"
+        hint: "newspaper article",
+        link: "https://www.taipeitimes.com/News/editorials/archives/2025/05/06/2003836383"
       }
     ]
   }
@@ -56,8 +58,10 @@ export function CaseGrid() {
                       <h3 className="text-xl font-medium leading-snug group-hover:text-primary transition-colors">
                         {item.title}
                       </h3>
-                      <Button variant="ghost" size="sm" className="shrink-0 text-primary hover:text-primary hover:bg-secondary/30 rounded-full pr-2">
-                        查看案例 <ArrowUpRight className="ml-2 w-4 h-4" />
+                      <Button variant="ghost" size="sm" className="shrink-0 text-primary hover:text-primary hover:bg-secondary/30 rounded-full pr-2" asChild>
+                        <a href={item.link} target="_blank" rel="noopener noreferrer">
+                          查看案例 <ArrowUpRight className="ml-2 w-4 h-4" />
+                        </a>
                       </Button>
                     </div>
                   </CardContent>
